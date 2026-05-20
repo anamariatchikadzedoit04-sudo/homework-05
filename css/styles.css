@@ -1,0 +1,170 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #fff;
+    padding: 28px 80px;
+    vertical-align: middle;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+header img {
+    display: inline-block;
+    vertical-align: middle;
+}
+.nav-items {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 115px;
+}
+
+.main-nav {
+    display: inline-block;
+}
+
+.main-nav li {
+    display: inline-block;
+    padding: 0 24px;
+}
+
+.nav items a,
+button {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.link-button {
+    color: #05073C;
+    font-weight: 400;
+    padding: 0 24px;
+}
+
+.primary-button {
+    background-color: #EB662B;
+    padding: 12px 20px;
+    border-radius: 200px;
+}
+
+.hero img {
+    width: 100%;
+    height: 702px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.text-wrapper {
+  width: 630px;
+  height: 290px;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-title {
+    font-size: 70px;
+    font-weight: 600;
+    line-height: 84px;
+    vertical-align: middle;
+    margin-bottom: 8px;
+}
+
+.hero-description {
+    font-weight: 400;
+    margin-bottom: 22px;
+}
+
+.section-title {
+    color: #05073C;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 45px;
+    display: inline-block;
+    margin-bottom: 48px;
+}
+
+
+.destination-card-title {
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.primary-button,
+.hero-title,
+.hero-description,
+.destination-card-title {
+    color: #fff;
+}
+
+.primary-button,
+.link-button,
+.hero-description,
+.destination-card-title {
+    font-size: 15px;
+}
+
+.link-button,
+.hero-description {
+    line-height: 28px;
+}
+
+.destinations {
+  width: 1320px;
+  margin: 60px auto;
+}
+
+.destination-card {
+  position: relative;
+  display: inline-block;
+  width: 300px;
+  height: 180px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  margin-right: 30px;
+  vertical-align: top;
+}
+
+.destination-card img {
+  border-radius: 20px;
+  width: 100%;
+}
+
+.paris-card-title {
+  position: absolute;
+  top: 15px;
+  left: 12px;
+  color: #fff;
+}
+.bangkok-card-title {
+  position: absolute;
+  top: 15px;
+  right: 12px;
+  color: #fff;
+}
+.bali-card-title {
+  position: absolute;
+  bottom: 15px;
+  left: 12px;
+  color: #fff;
+}
+.cappadocia-card-title {
+  position: absolute;
+  bottom: 15px;
+  right: 12px;
+  color: #fff;
+}
+.center-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+}
+
+
